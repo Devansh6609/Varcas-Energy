@@ -269,8 +269,10 @@ const CalculatorForm: React.FC<CalculatorFormProps> = ({ type, initialValue, cal
 
     return (
         <div className="relative">
-            <div className="absolute -top-20 -right-20 w-64 h-64 bg-neon-cyan/10 rounded-full blur-[100px] pointer-events-none"></div>
-            <div className="absolute -bottom-20 -left-20 w-64 h-64 bg-electric-blue/10 rounded-full blur-[100px] pointer-events-none"></div>
+            <div className="absolute inset-0 overflow-hidden pointer-events-none">
+                <div className="absolute -top-20 -right-20 w-64 h-64 bg-neon-cyan/10 rounded-full blur-[100px]"></div>
+                <div className="absolute -bottom-20 -left-20 w-64 h-64 bg-electric-blue/10 rounded-full blur-[100px]"></div>
+            </div>
 
             <div className="bg-glass-surface/40 backdrop-blur-3xl border border-glass-border/30 p-8 sm:p-10 rounded-3xl shadow-glow-sm shadow-neon-cyan/5 max-w-2xl mx-auto overflow-hidden">
                 <StepIndicator />

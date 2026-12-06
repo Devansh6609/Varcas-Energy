@@ -1,6 +1,6 @@
 import React from 'react';
 import { Testimonial, SuccessStory, StorySegment, PipelineStage } from './types';
-import logoIcon from './assets/logo-icon.png';
+import varcasLogo from './assets/varcas-logo.png';
 
 import sharmaResidenceImage from './assets/success-story-sharma-residence.png';
 import patelFarmsImage from './assets/success-story-patel-farms.png';
@@ -132,12 +132,14 @@ export const FAQ_DATA = [
     }
 ];
 
-export const Logo: React.FC<{ className?: string }> = ({ className }) => (
-    <div className={`flex items-center gap-3 ${className}`}>
-        <img src={logoIcon} alt="Varcas Energy Icon" className="h-10 md:h-14 w-auto object-contain brightness-110" />
-        <div className="flex flex-col justify-center leading-none">
-            <span className="text-solar-gold font-extrabold text-xl md:text-2xl tracking-tight uppercase">Varcas</span>
-            <span className="text-white font-bold text-[0.6rem] md:text-sm tracking-[0.2em] uppercase mt-0.5 opacity-90">Energy</span>
+export const Logo: React.FC<{ className?: string }> = ({ className = '' }) => (
+    <div className={`inline-flex items-center ${className}`}>
+        <div className="bg-gradient-to-br from-white/65 to-white/35 backdrop-blur-md rounded-lg md:rounded-xl px-2.5 py-1.5 md:px-3.5 md:py-2 shadow-lg border border-white/50 ring-1 ring-white/25 flex items-center justify-center">
+            <img
+                src={varcasLogo}
+                alt="Varcas Energy"
+                className="h-9 sm:h-11 md:h-12 lg:h-14 w-auto object-contain"
+            />
         </div>
     </div>
 );
@@ -238,24 +240,24 @@ export const PIPELINE_STAGES: PipelineStage[] = [
 
 // Human-readable labels for pipeline stages
 export const PIPELINE_STAGE_LABELS: Record<string, string> = {
-    'New_Lead':           '🆕 New Lead',
-    'Survey':             '📋 Survey',
-    'Quotation_Sent':     '💰 Quotation Sent',
-    'Customer_Approved':  '✅ Customer Approved',
-    'Material_Dispatched':'🚚 Material Dispatched',
-    'Installation':       '🔨 Installation',
-    'Completed':          '🏆 Completed',
-    'Lost':               '❌ Lost',
+    'New_Lead': '🆕 New Lead',
+    'Survey': '📋 Survey',
+    'Quotation_Sent': '💰 Quotation Sent',
+    'Customer_Approved': '✅ Customer Approved',
+    'Material_Dispatched': '🚚 Material Dispatched',
+    'Installation': '🔨 Installation',
+    'Completed': '🏆 Completed',
+    'Lost': '❌ Lost',
 };
 
 // Stage colors for UI
 export const PIPELINE_STAGE_COLORS: Record<string, { bg: string; text: string; border: string }> = {
-    'New_Lead':            { bg: 'bg-slate-500/10', text: 'text-slate-300', border: 'border-slate-500/30' },
-    'Survey':              { bg: 'bg-amber-500/10', text: 'text-amber-400', border: 'border-amber-500/30' },
-    'Quotation_Sent':      { bg: 'bg-blue-500/10',  text: 'text-blue-400',  border: 'border-blue-500/30' },
-    'Customer_Approved':   { bg: 'bg-violet-500/10',text: 'text-violet-400',border: 'border-violet-500/30' },
-    'Material_Dispatched': { bg: 'bg-orange-500/10',text: 'text-orange-400',border: 'border-orange-500/30' },
-    'Installation':        { bg: 'bg-cyan-500/10',  text: 'text-cyan-400',  border: 'border-cyan-500/30' },
-    'Completed':           { bg: 'bg-green-500/10', text: 'text-green-400', border: 'border-green-500/30' },
-    'Lost':                { bg: 'bg-red-500/10',   text: 'text-red-400',   border: 'border-red-500/30' },
-};
+    'New_Lead': { bg: 'bg-slate-500/10', text: 'text-slate-300', border: 'border-slate-500/30' },
+    'Survey': { bg: 'bg-amber-500/10', text: 'text-amber-400', border: 'border-amber-500/30' },
+    'Quotation_Sent': { bg: 'bg-blue-500/10', text: 'text-blue-400', border: 'border-blue-500/30' },
+    'Customer_Approved': { bg: 'bg-violet-500/10', text: 'text-violet-400', border: 'border-violet-500/30' },
+    'Material_Dispatched': { bg: 'bg-orange-500/10', text: 'text-orange-400', border: 'border-orange-500/30' },
+    'Installation': { bg: 'bg-cyan-500/10', text: 'text-cyan-400', border: 'border-cyan-500/30' },
+    'Completed': { bg: 'bg-green-500/10', text: 'text-green-400', border: 'border-green-500/30' },
+    'Lost': { bg: 'bg-red-500/10', text: 'text-red-400', border: 'border-red-500/30' },
+};
